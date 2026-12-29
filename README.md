@@ -11,4 +11,4 @@ Curso Estatística na Universidade Federal de Sergipe. Trabalho com Python, R, S
 | --- | --- | --- |
 | [Abrir painel de vendas](https://dashboard-topicos-whveanvztaev75yijvuz6b.streamlit.app/) · [Código](https://github.com/Mateuszsr/Dashboard-Topicos) | Quais categorias lideram em receita e em unidades vendidas? | Python, SQLite, Streamlit, Plotly |
 | [Pesquisa de iniciação científica sobre dengue](https://github.com/Mateuszsr/PIBIC---DENGUE-2024---NORDESTE) | Como a incidência varia entre municípios do Nordeste? | R, análise espacial |
-| [Série temporal da dengue em Sergipe](https://github.com/Mateuszsr/Analise-Temporal---DENGUE-SE) | Que padrões sazonais aparecem nas notificações mensais? | R, ARIMA |
+| [Série temporal da dengue em Sergipe](https://github.com/Mateuszsr/Analise-Temporal---DENGUE-SE) | Como a média móvel de 12 meses altera a leitura do pico de 2008? | R, ARIMA sazonal |
