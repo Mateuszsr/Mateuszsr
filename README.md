@@ -13,3 +13,4 @@ Curso Estatística na Universidade Federal de Sergipe. Trabalho com Python, R, S
 | [Pesquisa de iniciação científica sobre dengue](https://github.com/Mateuszsr/PIBIC---DENGUE-2024---NORDESTE) | Como a incidência varia entre municípios do Nordeste? | R, análise espacial |
 | [Série temporal da dengue em Sergipe](https://github.com/Mateuszsr/Analise-Temporal---DENGUE-SE) | Como a média móvel de 12 meses altera a leitura do pico de 2008? | R, ARIMA sazonal |
 | [Churn de cartão de crédito](https://github.com/Mateuszsr/Analise-de-CHURN-no-R) | Se a equipe puder contatar 10% da carteira, por quem começar? | R, regressão logística |
+| [Qualidade das notificações do SINAN](https://github.com/Mateuszsr/SQL---Sinan-dates) | Como evitar que dados incompletos distorçam indicadores por idade, município e período? | SQL, BigQuery |
